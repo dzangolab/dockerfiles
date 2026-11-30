@@ -1,4 +1,4 @@
-FROM metabase/metabase:v0.65.6.2
+FROM metabase/metabase:v0.65.7.3
 LABEL maintainer Dzango Technologies <info@dzango.com>
 
 COPY start.sh /app/start.sh
