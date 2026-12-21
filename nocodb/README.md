@@ -4,7 +4,7 @@ A custom Docker image for the Open-source no-code database [NocoDB](https://noco
 
 ## Base image
 
-This image is based on the [nocodb/nocodb:0.301.5](https://hub.docker.com/layers/nocodb/nocodb/0.301.5) image.
+This image is based on the [nocodb/nocodb:2026.12.0](https://hub.docker.com/layers/nocodb/nocodb/2026.12.0) image.
 
 ## Environment variables
 
@@ -15,7 +15,7 @@ The image supports all the [original environment variables](https://nocodb.com/d
 * `DATABASE_PASSWORD` - The database password
 * `DATABASE_PORT` - The database port (default: none, which lets NocoDB use the PostgreSQL default `5432`)
 * `DATABASE_USER` - The database user
-* `ENV_SECRETS_DEBUG` - A boolean flag for debugging the secret expansion process
+* `DZANGOLAB_DOCKER_SECRETS_DEBUG` - A boolean flag for debugging the secret expansion process
 
 The `DATABASE_*` variables are used to construct the `NC_DB` environment variable, unless that variable is present. See [Database credentials](#database-credentials).
 
@@ -88,7 +88,7 @@ services:
       - DATABASE_NAME=nocodb
       - DATABASE_PASSWORD_FILE=/run/secrets/nocodb-password
       - DATABASE_USER=nocodb
-      - ENV_SECRETS_DEBUG=1
+      - DZANGOLAB_DOCKER_SECRETS_DEBUG=1
       - NC_AUTH_JWT_SECRET_FILE=/run/secrets/nocodb-jwt-secret
     image: dzangolab/nocodb:local
     ports:
