@@ -4,7 +4,7 @@ A custom Docker image for the Open-source time tracker [Kimai](https://www.kimai
 
 ## Base image
 
-This image is based on the [kimai/kimai2:2.70.2](https://hub.docker.com/layers/kimai/kimai2/2.70.2) image.
+This image is based on the [kimai/kimai2:2.77.0](https://hub.docker.com/layers/kimai/kimai2/2.77.0) image.
 
 ## Environment variables
 
