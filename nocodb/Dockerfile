@@ -1,8 +1,9 @@
-ARG DOCKER_SECRETS_VERSION=0.9
+ARG DOCKER_SECRETS_VERSION=v1.1.4
+ARG NOCODB_VERSION=2026.12.0
 
 FROM dzangolab/docker-secrets:${DOCKER_SECRETS_VERSION} AS secrets
 
-FROM nocodb/nocodb:2026.10.1
+FROM nocodb/nocodb:${NOCODB_VERSION}
 
 RUN apk add --no-cache bash
 
@@ -14,7 +15,7 @@ LABEL org.opencontainers.image.source="https://github.com/dzangolab/dockerfiles/
 LABEL org.opencontainers.image.title="NocoDB"
 LABEL org.opencontainers.image.url="https://dzango.com"
 LABEL org.opencontainers.image.vendor="Dzango Technologies"
-LABEL org.opencontainers.image.version="2026.10.1"
+LABEL org.opencontainers.image.version="${NOCODB_VERSION}"
 
 COPY --from=secrets /expand_secrets.sh /expand_secrets.sh
 
