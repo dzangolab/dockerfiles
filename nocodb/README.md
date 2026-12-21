@@ -21,7 +21,7 @@ The `DATABASE_*` variables are used to construct the `NC_DB` environment variabl
 
 ## Docker secrets
 
-This image makes use of the `dzangolab/docker-secrets` image.
+This image makes use of the [`dzangolab/docker-secrets`](https://github.com/dzangolab/dockerfiles/tree/main/docker-secrets) image.
 
 Any environment variable can be defined via a [Docker secret](https://docs.docker.com/engine/swarm/secrets/) by declaring an environment variable with the `_FILE` suffix. The value of the `_FILE`-suffixed env var should be the path to the Docker secret.
 
